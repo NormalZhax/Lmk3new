@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Informasi Beasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="top-sub">SISTEM INFORMASI BEASISWA</div>
+    <div class="top-title" id="pageTitle">Beranda</div>
+  </div>
+
+  <div class="container">
+    <div id="page-beranda" class="page active">
+      <div class="hero-card">
+        <div class="hero-tag">PENGELOLAAN SELEKSI BEASISWA</div>
+        <div class="hero-title">Seleksi lebih terukur dengan logika matematika.</div>
+        <div class="hero-desc">Evaluasi mahasiswa berdasarkan 5 kriteria logika proposisional.</div>
+        <button class="btn-hero" onclick="switchTab('tambah')">+ Input Mahasiswa</button>
+      </div>
+
+      <div class="sec-title">Ringkasan Data</div>
+      <div class="stats-grid">
+        <div class="stat-box stat-total">
+          <div class="stat-num" id="statTotal">0</div>
+          <div class="stat-label">Total Data</div>
+        </div>
+        <div class="stat-box stat-layak">
+          <div class="stat-num" id="statLayak">0</div>
+          <div class="stat-label">Diterima</div>
+        </div>
+        <div class="stat-box stat-tidak">
+          <div class="stat-num" id="statTidak">0</div>
+          <div class="stat-label">Ditolak</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="sec-title">Kriteria Seleksi (U = P &and; Q &and; R &and; S &and; T)</div>
+        <div class="crit-row"><span>P : IPK</span><b>Min 3,25</b></div>
+        <div class="crit-row"><span>Q : Kehadiran</span><b>Min 80%</b></div>
+        <div class="crit-row"><span>R : Penghasilan</span><b>Maks Rp3.000.000</b></div>
+        <div class="crit-row"><span>S : Prestasi</span><b>Min 1 prestasi</b></div>
+        <div class="crit-row"><span>T : Beasiswa lain</span><b>Tidak menerima</b></div>
+      </div>
+    </div>
+
+    <div id="page-tambah" class="page">
+      <div class="card">
+        <div class="sec-title">Input Data Mahasiswa</div>
+        <form id="formBeasiswa" onsubmit="simpanData(event)">
+          <input type="text" id="nama" class="form-input" placeholder="Nama Mahasiswa" required>
+          <input type="number" id="nim" class="form-input" placeholder="NIM" required>
+          <input type="number" step="0.01" id="ipk" class="form-input" placeholder="IPK (contoh: 3.60)" required>
+          <input type="number" id="kehadiran" class="form-input" placeholder="Kehadiran % (contoh: 90)" required>
+          <input type="number" id="penghasilan" class="form-input" placeholder="Penghasilan Ortu (contoh: 2500000)" required>
+          <input type="number" id="prestasi" class="form-input" placeholder="Jumlah Prestasi (contoh: 2)" required>
+          <select id="beasiswaLain" class="form-input">
+            <option value="T">Tidak menerima beasiswa lain (T)</option>
+            <option value="Y">Sedang menerima beasiswa lain (Y)</option>
+          </select>
+          <button type="submit" class="btn-submit">Evaluasi &amp; Simpan</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="page-data" class="page">
+      <div id="listContainer"></div>
+    </div>
+
+    <div id="page-aturan" class="page">
+      <div class="card">
+        <div class="sec-title">Logika Proposisional &amp; Predikat</div>
+        <div class="formula">U = P &and; Q &and; R &and; S &and; T</div>
+        <p class="rule-text">Diterima (U) bernilai True hanya jika seluruh proposisi P, Q, R, S, dan T bernilai True (Modus Ponens).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <button class="nav-item active" id="nav-beranda" onclick="switchTab('beranda')">Beranda</button>
+    <button class="nav-item" id="nav-tambah" onclick="switchTab('tambah')">Tambah</button>
+    <button class="nav-item" id="nav-data" onclick="switchTab('data')">Data</button>
+    <button class="nav-item" id="nav-aturan" onclick="switchTab('aturan')">Aturan</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

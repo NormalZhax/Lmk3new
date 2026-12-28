@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+body { background: #f3f5f9; color: #1e293b; padding-bottom: 75px; }
+.top-bar { background: #fff; padding: 14px 18px; border-bottom: 1px solid #e2e8f0; }
+.top-sub { font-size: 11px; font-weight: bold; color: #64748b; }
+.top-title { font-size: 20px; font-weight: bold; color: #0f172a; }
+.container { padding: 16px; max-width: 500px; margin: auto; }
+.page { display: none; }
+.page.active { display: block; }
+.hero-card { background: #1e3a8a; color: #fff; border-radius: 16px; padding: 18px; margin-bottom: 18px; }
+.hero-tag { font-size: 11px; color: #93c5fd; margin-bottom: 6px; }
+.hero-title { font-size: 18px; font-weight: bold; margin-bottom: 8px; }
+.hero-desc { font-size: 13px; color: #cbd5e1; margin-bottom: 14px; }
+.btn-hero { background: #fff; color: #0f172a; border: none; padding: 10px 14px; border-radius: 8px; font-weight: bold; }
+.sec-title { font-size: 15px; font-weight: bold; margin-bottom: 10px; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 18px; }
+.stat-box { border-radius: 12px; padding: 12px 8px; text-align: center; }
+.stat-total { background: #e2e8f0; }
+.stat-layak { background: #dcfce7; color: #15803d; }
+.stat-tidak { background: #fee2e2; color: #b91c1c; }
+.stat-num { font-size: 22px; font-weight: bold; }
+.stat-label { font-size: 12px; }
+.card { background: #fff; border-radius: 14px; padding: 16px; margin-bottom: 14px; border: 1px solid #e2e8f0; }
+.crit-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-size: 13px; }
+.form-input { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px; font-size: 14px; }
+.btn-submit { width: 100%; background: #1e3a8a; color: #fff; border: none; padding: 12px; border-radius: 10px; font-weight: bold; }
+.badge { padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: bold; float: right; }
+.badge-layak { background: #dcfce7; color: #15803d; }
+.badge-tidak { background: #fee2e2; color: #b91c1c; }
+.eval-box { background: #f8fafc; padding: 10px; border-radius: 8px; margin-top: 10px; font-size: 12px; line-height: 1.6; }
+.btn-del { background: none; border: none; color: #dc2626; font-weight: bold; font-size: 12px; margin-top: 8px; }
+.formula { background: #f1f5f9; padding: 12px; border-radius: 8px; text-align: center; font-weight: bold; margin: 10px 0; }
+.rule-text { font-size: 13px; color: #475569; line-height: 1.5; }
+.bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid #e2e8f0; display: flex; padding: 12px 0; }
+.nav-item { flex: 1; background: none; border: none; font-size: 12px; font-weight: bold; color: #64748b; }
+.nav-item.active { color: #1e3a8a; }
